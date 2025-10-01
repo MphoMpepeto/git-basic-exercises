@@ -1,0 +1,64 @@
+    1  ls
+    2  mkdir git-basic-exercises
+    3  cd git-basic-exercises
+    4  ls -a
+    5  git init
+    6  ls -a
+    7  git status
+    8  touch README.md
+    9  ls -a
+   10  git log
+   11  git status
+   12  git log
+   13  git add README.md
+   14  git status
+   15  git reset README.md
+   16  git status
+   17  git add README.md
+   18  git commit -m "initial commit of a README file"
+   19  git config --global user.name "Your Name"
+   20  git config --global user.name "Mpho Mpepeto"
+   21  git config --global user.email "mpho.mpepeto@alumni.uct.ac.za"
+   22  git config --list
+   23  git commit -m "initial commit of a readme file"
+   24  git log
+   25  q
+   26  nano README.md
+   27  cat README.md
+   28  git stats
+   29  git status
+   30  git commit -m "second commit"
+   31  git add README.md
+   32  git commit -m "second commit"
+   33  nano README.md
+   34  git add README.md
+   35  git commit -m "third commit"
+   36  cat README.md
+   37  git log
+   38  q
+   39  git checkout [200~ 1eccb86cc01e5c51c683a193a730e20628cd3fed
+   40  git checkout 1eccb86cc01e5c51c683a193a730e20628cd3fed
+   41  cat README.md
+   42  git checkout master
+   43  cat README.md
+   44  git branch
+   45  git branch milkshake-flavours
+   46  git branch
+   47  git checkout milkshake-flavours
+   48  git checkout master
+   49  git checkout milkshake-flavours
+   50  nano milkshake.md
+   51  git status
+   52  git add milkshake.md
+   53  git commit -m "added milkshake flavours"
+   54  git log --online
+   55  git log --oneline
+   56  git checkout master
+   57  ls -a
+   58  git checkout -b history
+   59  git branch
+   60  git log --oneline
+   61  history > history.txt
+   62  history>history.txt
+   63  git add history
+   64  history > history.txt
